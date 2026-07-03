@@ -1,0 +1,47 @@
+{
+  "name": "dev-excuse-generator",
+  "version": "1.0.0",
+  "description": "Generate funny developer excuses",
+  "type": "module",
+  "main": "./cli/index.js",
+  "bin": {
+    "dev-excuse": "./cli/index.js"
+  },
+  "scripts": {
+    "dev-excuse": "node cli/index.js",
+    "test": "node --test tests/*.mjs",
+    "lint": "eslint cli lib",
+    "format": "prettier -w cli lib README.md",
+    "smoke": "node cli/index.js --help"
+  },
+  "keywords": [
+    "excuse",
+    "developer",
+    "fun",
+    "cli",
+    "generator"
+  ],
+  "author": "Pujo",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "cli",
+    "lib",
+    "templates",
+    "docs",
+    "types"
+  ],
+  "dependencies": {
+    "commander": "^12.1.0",
+    "chalk": "^5.3.0",
+    "clipboardy": "^4.0.0",
+    "open": "^10.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^9.13.0",
+    "prettier": "^3.3.3",
+    "mocha": "^10.7.3"
+  }
+}
